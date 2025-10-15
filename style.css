@@ -1,0 +1,9 @@
+.article p {
+  color: orange;
+}
+section p {
+  color: purple;
+}
+span p {
+  font-weight: bold;
+}
